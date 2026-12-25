@@ -11,6 +11,7 @@
 <p align="center">
   <a href="mailto:gajularohith2005@gmail.com"><img src="https://img.shields.io/badge/HIRE%20ME-Email-DC2626?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me" /></a>
   <a href="https://www.linkedin.com/in/rohith-gajula-24977b291"><img src="https://img.shields.io/badge/CONNECT-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://github.com/gajularohith2005?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub repositories" /></a>
 </p>
 
 ---
@@ -25,16 +26,16 @@
 
 ## 🔥 Flagship Work
 
-### 🖥️ 32-bit Single-Cycle RISC-V Processor
+### 🖥️ [32-bit Single-Cycle RISC-V Processor ↗][riscv]
 - **Designed** the ALU, register file, memory, control unit and datapath.
 - **Implemented** R, I, S, B, U and J instruction formats.
 - **Simulated and synthesized** in Xilinx Vivado.
 
-### 🔌 SPI Protocol: RTL to GDSII
+### 🔌 [SPI Protocol: RTL to GDSII ↗][spi]
 - **Executed** synthesis, placement, routing and GDSII generation using Yosys and Q-Flow.
 - **Validated** the design through STA, DRC and LVS report analysis.
 
-### 🔬 Two-Stage Miller-Compensated CMOS Op-Amp
+### 🔬 [Two-Stage Miller-Compensated CMOS Op-Amp ↗][opamp]
 - **Sized** transistors and bias currents from GBW, slew rate and phase margin.
 - **Analyzed** DC, AC, transient, pole-zero and noise behaviour in Cadence Virtuoso (180 nm, 1.8 V, 10 pF).
 - Built during the **NIT Calicut & NIELIT** online VLSI internship.
@@ -60,3 +61,7 @@ IEEE Conference Paper, CISPSSE-2026. 3D Sentaurus TCAD study of a 10 nm double-c
 
 <p align="center"><b>Looking for a fresher who is serious about silicon? Let's talk.</b><br/>
 📩 <a href="mailto:gajularohith2005@gmail.com">gajularohith2005@gmail.com</a></p>
+
+[riscv]: https://github.com/gajularohith2005/single-cycle-riscv-processor
+[spi]: https://github.com/gajularohith2005/Spi-Using-Yosys-and-Q-Flow
+[opamp]: https://github.com/gajularohith2005/Two-Stage-CMOS-Operational-Amplifier
