@@ -44,6 +44,15 @@
 **Comparative Investigation of Spacer Dielectrics in Junction and Junctionless Vertically Stacked GAA Nanosheet FETs**  
 IEEE Conference Paper, CISPSSE-2026. 3D Sentaurus TCAD study of a 10 nm double-channel device across nine spacer configurations.
 
+## 🧩 More RTL Projects
+
+| Project | Focus |
+|:--|:--|
+| 🚦 [Automatic Railway Level Crossing Controller ↗][railway] | Verilog control logic, NIT Calicut & NIELIT internship mini project |
+| 🚥 [Traffic Light Controller ↗][traffic] | Digital control design |
+| ⚙️ [Single-Cycle RISC-V at Gate Level ↗][riscv-gate] | Gate-level processor modelling |
+| 🔢 [7-Segment Display ↗][sevenseg] | Display decoding logic |
+
 ## 🛠️ Arsenal
 
 **HDL & Code:** `Verilog` `SystemVerilog` `Python` `C` `Java` `Perl` `Shell`  
@@ -65,3 +74,7 @@ IEEE Conference Paper, CISPSSE-2026. 3D Sentaurus TCAD study of a 10 nm double-c
 [riscv]: https://github.com/gajularohith2005/single-cycle-riscv-processor
 [spi]: https://github.com/gajularohith2005/Spi-Using-Yosys-and-Q-Flow
 [opamp]: https://github.com/gajularohith2005/Two-Stage-CMOS-Operational-Amplifier
+[railway]: https://github.com/gajularohith2005/Automatic-Railway-Level-Crossing-Controller
+[traffic]: https://github.com/gajularohith2005/traffic_light_controller
+[riscv-gate]: https://github.com/gajularohith2005/single-cycle-risc-V-using-gate-level-
+[sevenseg]: https://github.com/gajularohith2005/7-segment-display
