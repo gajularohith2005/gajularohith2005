@@ -38,7 +38,6 @@
 ### 🔬 [Two-Stage Miller-Compensated CMOS Op-Amp ↗][opamp]
 - **Sized** transistors and bias currents from GBW, slew rate and phase margin.
 - **Analyzed** DC, AC, transient, pole-zero and noise behaviour in Cadence Virtuoso (180 nm, 1.8 V, 10 pF).
-- Built during the **NIT Calicut & NIELIT** online VLSI internship.
 
 ### 📄 Publication (Co-author)
 **Comparative Investigation of Spacer Dielectrics in Junction and Junctionless Vertically Stacked GAA Nanosheet FETs**  
