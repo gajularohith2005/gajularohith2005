@@ -1,48 +1,62 @@
-# Hi, I'm Gajula Rohith 👋
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:1E3A8A,100:06B6D4&height=210&section=header&text=GAJULA%20ROHITH&fontSize=48&fontColor=ffffff&desc=From%20RTL%20to%20GDSII%20%7C%20VLSI%20Fresher%20%7C%20Class%20of%202027&descSize=18&descAlignY=60" alt="Gajula Rohith, VLSI fresher, class of 2027" />
+</p>
 
-**ECE undergraduate at VIT-AP · VLSI, RTL and Physical Design**
+<h3 align="center">⚡ I design it in RTL, take it through physical design and study the device underneath.</h3>
 
-[LinkedIn](https://www.linkedin.com/in/rohith-gajula-24977b291) · [Email](mailto:gajularohith2005@gmail.com) · [GitHub](https://github.com/gajularohith2005)
+<p align="center">
+  <img src="https://img.shields.io/badge/OPEN%20TO-VLSI%20Internships%20%26%20Entry--Level%20Roles-16A34A?style=for-the-badge" alt="Open to VLSI internships and entry-level roles" />
+</p>
 
-I work across RTL design, ASIC physical design, analog circuit analysis and semiconductor device simulation.
+<p align="center">
+  <a href="mailto:gajularohith2005@gmail.com"><img src="https://img.shields.io/badge/HIRE%20ME-Email-DC2626?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me" /></a>
+  <a href="https://www.linkedin.com/in/rohith-gajula-24977b291"><img src="https://img.shields.io/badge/CONNECT-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+</p>
 
-- 🔭 **Building:** a 32-bit single-cycle RISC-V processor
-- ⚙️ **Working on:** RTL-to-GDSII physical design and analog verification
-- 🌱 **Learning:** UVM, TCL and DFT/ATPG
-- 💡 **Interested in:** open-source RISC-V, FPGA prototyping and RTL verification
+---
 
-## Skills
+## 🎯 Why Interview Me
 
-**Languages:** Verilog, SystemVerilog, Python, C, Java, Perl, Shell  
-**Design:** RTL, FSM, Digital Logic, Timing Analysis, SPI, UART, I²C  
-**Tools:** Vivado, Yosys, Q-Flow, Cadence Virtuoso, Sentaurus TCAD, LTspice, Git
+| 🧠 RTL | 🏗️ Physical Design | 📐 Analog | 📄 Research |
+|:-:|:-:|:-:|:-:|
+| **32-bit RISC-V** processor | **RTL-to-GDSII** on an SPI design | **180 nm** two-stage op-amp | **IEEE** conference paper |
 
-## Projects
+**B.Tech ECE, VIT-AP · CGPA 8.71 · 2023–2027**
 
-**Single-Cycle RISC-V Processor** · `Verilog` `Vivado`  
-32-bit processor with ALU, register file, memory, control unit and datapath. Supports R, I, S, B, U and J formats; simulated and synthesized.
+## 🔥 Flagship Work
 
-**SPI Protocol: RTL-to-GDSII** · `Verilog` `Yosys` `Q-Flow`  
-Synthesis, placement, routing, STA, DRC, LVS and GDSII generation, with timing and physical verification reports analyzed.
+### 🖥️ 32-bit Single-Cycle RISC-V Processor
+- **Designed** the ALU, register file, memory, control unit and datapath.
+- **Implemented** R, I, S, B, U and J instruction formats.
+- **Simulated and synthesized** in Xilinx Vivado.
 
-**Two-Stage CMOS Op-Amp** · `Cadence Virtuoso` `180 nm`  
-Miller-compensated design with PMOS input pair, 1.8 V supply and 10 pF load, built during the NIT Calicut & NIELIT VLSI internship. Sized from GBW, slew rate and phase margin; verified with DC, AC, transient, pole-zero and noise analyses.
+### 🔌 SPI Protocol: RTL to GDSII
+- **Executed** synthesis, placement, routing and GDSII generation using Yosys and Q-Flow.
+- **Validated** the design through STA, DRC and LVS report analysis.
 
-## Publication
+### 🔬 Two-Stage Miller-Compensated CMOS Op-Amp
+- **Sized** transistors and bias currents from GBW, slew rate and phase margin.
+- **Analyzed** DC, AC, transient, pole-zero and noise behaviour in Cadence Virtuoso (180 nm, 1.8 V, 10 pF).
+- Built during the **NIT Calicut & NIELIT** online VLSI internship.
 
+### 📄 Publication (Co-author)
 **Comparative Investigation of Spacer Dielectrics in Junction and Junctionless Vertically Stacked GAA Nanosheet FETs**  
-IEEE Conference Paper, CISPSSE-2026 (Co-author). 3D Sentaurus TCAD study of a 10 nm double-channel device across nine spacer configurations.
+IEEE Conference Paper, CISPSSE-2026. 3D Sentaurus TCAD study of a 10 nm double-channel device across nine spacer configurations.
 
-## Education
+## 🛠️ Arsenal
 
-| Degree | Institute / Board | Score | Year |
-|:--|:--|:--|:--|
-| B.Tech, ECE | VIT-AP | 8.71 CGPA | 2023–2027 |
-| Senior Secondary | BIEAP | 95.8% | 2021–2023 |
-| Secondary | SSC | 95.3% | 2021 |
+**HDL & Code:** `Verilog` `SystemVerilog` `Python` `C` `Java` `Perl` `Shell`  
+**EDA:** `Vivado` `Yosys` `Q-Flow` `Cadence Virtuoso` `Sentaurus TCAD` `LTspice`  
+**Core:** `RTL Design` `FSM` `Digital Logic` `Timing Analysis` `SPI` `UART` `I²C` `Git`  
+**Levelling up:** `UVM` `TCL` `STA` `DFT/ATPG`
 
-## Certifications
+## 🏅 Training
 
-- VLSI Physical Design with Timing Analysis, NPTEL
-- VLSI Physical Design Internship, Maven Silicon
-- VLSI Physical Design Workshop, Semicon Technolabs
+- VLSI Physical Design with Timing Analysis, **NPTEL**
+- VLSI Physical Design Internship, **Maven Silicon**
+- VLSI Physical Design Workshop, **Semicon Technolabs**
+
+---
+
+<p align="center"><b>Looking for a fresher who is serious about silicon? Let's talk.</b><br/>
+📩 <a href="mailto:gajularohith2005@gmail.com">gajularohith2005@gmail.com</a></p>
